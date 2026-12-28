@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Etmos</title><script src="owlbear.js"></script></head>
+<body><script>
+// Fica ativo na sala do Owlbear e mostra a todos o que foi conjurado ou rolado.
+if (window.OBR && OBR.isAvailable) OBR.onReady(function () {
+  OBR.broadcast.onMessage('etmos/aviso', function (e) {
+    var t = e && e.data && e.data.t;
+    if (typeof t === 'string') OBR.notification.show(t.slice(0, 200), 'DEFAULT').catch(function () {});
+  });
+});
+</script></body></html>

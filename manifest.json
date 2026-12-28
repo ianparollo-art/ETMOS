@@ -1,0 +1,16 @@
+{
+  "name": "Etmos",
+  "version": "2.0.0",
+  "manifest_version": 1,
+  "description": "Grimório, fichas e dados de Etmos dentro da sala.",
+  "icon": "https://ianparollo-art.github.io/ETMOS/icone.svg",
+  "homepage_url": "https://ianparollo-art.github.io/ETMOS/",
+  "action": {
+    "title": "Etmos",
+    "icon": "https://ianparollo-art.github.io/ETMOS/icone.svg",
+    "popover": "https://ianparollo-art.github.io/ETMOS/index.html",
+    "width": 440,
+    "height": 760
+  },
+  "background_url": "https://ianparollo-art.github.io/ETMOS/fundo.html"
+}
